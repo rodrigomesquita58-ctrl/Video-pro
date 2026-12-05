@@ -1,12 +1,12 @@
 {
   "name": "video-pro",
-  "version": "1.1.0",
-  "description": "Produção programática de vídeos e animações com JSON, renderização 2D/3D, narração e lip sync.",
+  "version": "1.2.0",
+  "description": "Produção programática de vídeo 2D/3D com direção cinematográfica, voz neural PT-BR e controle anti-slideshow.",
   "skills": "./skills/",
   "interface": {
     "displayName": "Video Pro",
-    "shortDescription": "Vídeos e animações por código",
-    "longDescription": "Produção programática de vídeos e animações com JSON, renderização 2D/3D, narração e lip sync.",
+    "shortDescription": "Animação cinematográfica por código",
+    "longDescription": "Produção programática de vídeo 2D/3D com direção cinematográfica, voz neural PT-BR e controle anti-slideshow.",
     "category": "Other",
     "capabilities": []
   }
