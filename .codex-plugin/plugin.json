@@ -1,6 +1,6 @@
 {
   "name": "video-pro",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Produção programática de vídeo 2D/3D com direção cinematográfica, voz neural PT-BR e controle anti-slideshow.",
   "skills": "./skills/",
   "interface": {
