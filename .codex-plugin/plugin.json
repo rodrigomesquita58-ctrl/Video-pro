@@ -1,0 +1,13 @@
+{
+  "name": "video-pro",
+  "version": "1.1.0",
+  "description": "Produção programática de vídeos e animações com JSON, renderização 2D/3D, narração e lip sync.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Video Pro",
+    "shortDescription": "Vídeos e animações por código",
+    "longDescription": "Produção programática de vídeos e animações com JSON, renderização 2D/3D, narração e lip sync.",
+    "category": "Other",
+    "capabilities": []
+  }
+}
