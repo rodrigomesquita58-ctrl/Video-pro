@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "name": "Poly Haven",
+      "url": "https://polyhaven.com/",
+      "type": "HDRI, models, textures"
+    },
+    {
+      "name": "ambientCG",
+      "url": "https://ambientcg.com/",
+      "type": "PBR"
+    },
+    {
+      "name": "MakeHuman",
+      "url": "https://www.makehumancommunity.org/",
+      "type": "human base"
+    }
+  ],
+  "assets": [],
+  "requiredFields": [
+    "path",
+    "source",
+    "license",
+    "attribution"
+  ],
+  "note": "Catalog only; verify each license and download explicitly. No bundled assets."
+}
