@@ -1,0 +1,9 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "durationSeconds": 30,
+  "blend": "scene.blend",
+  "audio": "master.wav",
+  "approvedPreview": false
+}
